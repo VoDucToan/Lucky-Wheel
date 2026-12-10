@@ -1,0 +1,10 @@
+/*
+ * Thứ tự ưu tiên: layer khai báo sau thắng layer khai báo trước,
+ * không phụ thuộc độ cụ thể (specificity) của selector.
+ * CSS của từng feature đặt trong @layer components.
+ */
+@layer reset, tokens, base, components, utilities;
+
+@import './reset.css';
+@import './tokens.css';
+@import './base.css';
